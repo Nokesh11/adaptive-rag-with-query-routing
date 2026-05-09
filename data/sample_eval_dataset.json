@@ -1,0 +1,22 @@
+[
+  {
+    "question": "What is the capital of France?",
+    "ground_truth": "Paris is the capital of France.",
+    "expected_route": "direct_llm"
+  },
+  {
+    "question": "What are the latest developments in large language models?",
+    "ground_truth": "Recent LLM developments include improved reasoning, multimodal capabilities, and longer context windows.",
+    "expected_route": "web_search"
+  },
+  {
+    "question": "Summarize the key findings from the uploaded research paper.",
+    "ground_truth": "The key findings are described in the uploaded document.",
+    "expected_route": "vectorstore"
+  },
+  {
+    "question": "Compare what the document says about transformers vs the current state of the art.",
+    "ground_truth": "A comparison of document content with current research.",
+    "expected_route": "hybrid"
+  }
+]
