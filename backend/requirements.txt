@@ -1,0 +1,38 @@
+# Core LangChain + LangGraph
+langchain
+langgraph
+langchain-openai
+langchain-groq
+langchain-community
+langchain-chroma
+
+# Vector DB
+chromadb
+
+# Document parsing
+pymupdf
+beautifulsoup4
+requests
+
+# Web search
+tavily-python
+
+# API
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+pydantic-settings
+
+# Evaluation
+ragas
+datasets
+
+# Utilities
+python-dotenv
+structlog
+tenacity
+httpx
+
+# Cross-encoder reranker
+sentence-transformers
