@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: #0f1117;
+  color: #e2e8f0;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.route-badge-vectorstore { @apply bg-blue-500/20 text-blue-300 border border-blue-500/40; }
+.route-badge-web_search  { @apply bg-emerald-500/20 text-emerald-300 border border-emerald-500/40; }
+.route-badge-direct_llm  { @apply bg-purple-500/20 text-purple-300 border border-purple-500/40; }
+.route-badge-hybrid      { @apply bg-amber-500/20 text-amber-300 border border-amber-500/40; }
+
+.scrollbar-thin::-webkit-scrollbar { width: 4px; }
+.scrollbar-thin::-webkit-scrollbar-track { background: transparent; }
+.scrollbar-thin::-webkit-scrollbar-thumb { background: #334155; border-radius: 2px; }
